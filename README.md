@@ -1,5 +1,16 @@
 # Nuclear Theme Registry
 
+the theme registry for the sonarium android app. the app reads
+`v2/themes.json` from here through jsdelivr, so what ships here is
+what sonarium users get.
+
+sonarium-branded themes (author: `sonarium`, e.g. sonarium void,
+sonarium blood, sonarium dawn) are maintained directly on master;
+community themes are synced from upstream
+[NuclearPlayer/theme-registry](https://github.com/NuclearPlayer/theme-registry).
+
+---
+
 The official index of community themes for [Nuclear](https://github.com/nukeop/nuclear).
 
 ## What is this?
