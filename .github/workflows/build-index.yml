@@ -42,5 +42,5 @@ jobs:
         uses: gacts/purge-jsdelivr-cache@v1
         with:
           url: |
-            https://cdn.jsdelivr.net/gh/NuclearPlayer/theme-registry@master/themes.json
-            https://cdn.jsdelivr.net/gh/NuclearPlayer/theme-registry@master/v2/themes.json
+            https://cdn.jsdelivr.net/gh/sonariumapp/theme-registry@master/themes.json
+            https://cdn.jsdelivr.net/gh/sonariumapp/theme-registry@master/v2/themes.json
