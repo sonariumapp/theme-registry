@@ -65,7 +65,13 @@
     "seekbar-track-foreground": "#1f1f1f",
     "radius-sm": "6px",
     "radius-md": "8px",
-    "radius-lg": "12px"
+    "radius-lg": "12px",
+    "font-family": "'DM Sans', system-ui, -apple-system, sans-serif",
+    "font-family-heading": "'Bricolage Grotesque', 'DM Sans', sans-serif",
+    "font-family-mono": "'Space Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace",
+    "font-weight-normal": "400",
+    "font-weight-bold": "700",
+    "font-weight-extra-bold": "800"
   },
   "dark": {
     "background": "#282a36",
@@ -86,7 +92,7 @@
     "accent-blue": "#8be9fd",
     "accent-orange": "#ffb86c",
     "accent-cyan": "#8be9fd",
-    "accent-red": "#ff5555",
+    "accent-red": "oklch(0.6849 0.2063 24.43)",
     "accent-green-foreground": "#282a36",
     "accent-yellow-foreground": "#282a36",
     "accent-purple-foreground": "#282a36",
@@ -116,6 +122,12 @@
     "seekbar-track-foreground": "#f8f8f2",
     "radius-sm": "6px",
     "radius-md": "8px",
-    "radius-lg": "12px"
+    "radius-lg": "12px",
+    "font-family": "'DM Sans', system-ui, -apple-system, sans-serif",
+    "font-family-heading": "'Bricolage Grotesque', 'DM Sans', sans-serif",
+    "font-family-mono": "'Space Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace",
+    "font-weight-normal": "400",
+    "font-weight-bold": "700",
+    "font-weight-extra-bold": "800"
   }
 }

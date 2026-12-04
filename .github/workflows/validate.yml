@@ -8,6 +8,15 @@ on:
       - 'v2/**'
       - 'schema/**'
       - 'scripts/**'
+  push:
+    branches:
+      - master
+    paths:
+      - 'themes/**'
+      - 'themes.json'
+      - 'v2/**'
+      - 'schema/**'
+      - 'scripts/**'
 
 jobs:
   validate:
